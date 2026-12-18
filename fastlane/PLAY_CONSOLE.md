@@ -83,13 +83,13 @@ Copy from `fastlane/metadata/android/en-US/`: `title.txt`, `short_description.tx
 | Tags | Virtual private network (VPN), Privacy & security, Network connectivity, Wi-fi |
 | AI asset declaration | Don't label assets |
 | Email | coderohin@gmail.com (already public in the privacy policy) |
-| Website | https://rohinmaharjan.com.np/quietroute/ |
-| Privacy policy | https://rohinmaharjan.com.np/quietroute/privacy.html |
+| Website | https://techpasa.com/apps/quietroute/ |
+| Privacy policy | https://techpasa.com/apps/quietroute/privacy/ |
 
 ## 3. App content
 
 ### Privacy policy
-`https://rohinmaharjan.com.np/quietroute/privacy.html` (also linked in the app: Settings → Privacy policy, and on the VPN notice).
+`https://techpasa.com/apps/quietroute/privacy/` (also linked in the app: Settings → Privacy policy, and on the VPN notice).
 
 ### App access
 **All functionality in my app is available without any access restrictions.** (No sign-in.)
@@ -237,7 +237,7 @@ Only after ics-openvpn's author has granted a licence for it (see NOTICE.md), an
   RESEARCH.md and the privacy policy, and add an ads section to the policy (AdMob, the advertising ID,
   consent in the EEA/UK, a link to Google's policy). The in-app VPN notice already changes by build.
 - **AdMob account:** create the app in AdMob, put its IDs in `ads.properties`, set up the consent
-  message (Privacy & messaging → GDPR), and add an `app-ads.txt` on rohinmaharjan.com.np.
+  message (Privacy & messaging → GDPR), and add an `app-ads.txt` on techpasa.com (the developer website) and rohinmaharjan.com.np.
 
 ## Sources
 - [VpnService policy and declaration](https://support.google.com/googleplay/android-developer/answer/12564964)

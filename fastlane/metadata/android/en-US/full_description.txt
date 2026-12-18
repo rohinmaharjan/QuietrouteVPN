@@ -36,4 +36,4 @@ Quietroute VPN uses Android's VpnService to create the encrypted tunnel (Full VP
 OPEN SOURCE
 Quietroute VPN is free software under the GNU GPL, built on OpenVPN for Android (ics-openvpn). The full source code: https://github.com/rohinmaharjan/QuietrouteVPN
 
-Privacy policy: https://rohinmaharjan.com.np/quietroute/privacy.html
+Privacy policy: https://techpasa.com/apps/quietroute/privacy/

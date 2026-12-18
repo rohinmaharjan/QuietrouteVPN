@@ -128,7 +128,7 @@ struct SettingsView: View {
                     Button { model.replayOnboarding() } label: {
                         Label("Show welcome screens", systemImage: "play.circle")
                     }
-                    Link(destination: URL(string: "https://rohinmaharjan.com.np/quietroute/privacy.html")!) {
+                    Link(destination: URL(string: "https://techpasa.com/apps/quietroute/privacy/")!) {
                         Label("Privacy policy", systemImage: "hand.raised")
                     }
                     Link(destination: URL(string: "https://github.com/rohinmaharjan/QuietrouteVPN")!) {

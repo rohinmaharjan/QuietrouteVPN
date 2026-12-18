@@ -36,7 +36,7 @@ import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.unit.dp
 import com.quietroute.vpn.ads.Ads
 
-const val PRIVACY_POLICY_URL = "https://rohinmaharjan.com.np/quietroute/privacy.html"
+const val PRIVACY_POLICY_URL = "https://techpasa.com/apps/quietroute/privacy/"
 const val SOURCE_CODE_URL = "https://github.com/rohinmaharjan/QuietrouteVPN"
 const val PLAY_ID = "com.quietroute.vpn"
 

@@ -64,7 +64,7 @@ Name check, December 2026 (USPTO, WIPO Global Brand Database, Google Play, App S
 - Veilway: "Veilway: Ad Block Browser" is already on Google Play, beside VPNs named Veil.
 - Earlier rejects: Skylane (SkyVPN, SkyLink VPN), Driftline (DriftVPN), Harborline and Tidewall (existing VPN brands).
 
-This is a screen, not legal clearance. quietroute.com is someone else's, so the pages live at rohinmaharjan.com.np/quietroute/.
+This is a screen, not legal clearance. quietroute.com is someone else's, so the pages live on the company site, techpasa.com/apps/quietroute/.
 
 ## 6. Store listing
 
@@ -75,7 +75,7 @@ This is a screen, not legal clearance. quietroute.com is someone else's, so the 
   `free,dns,changer,speed,test,hide,ip,security,hotspot,kill,switch,travel,streaming,usa,uk,japan` (94 characters)
   - Apple combines words across the name, subtitle and keyword field, so `speed`+`test` also matches "vpn speed test", `dns`+`changer` matches "dns changer", and `japan` matches "vpn japan".
   - Left out: `vpn`, `fast`, `proxy` (already in the name), `wifi`, `secure` (in the subtitle), `private` (searched less than the rest, and the list is full), `shield` (Hotspot Shield is a competitor's brand) and `wireguard` (the app uses OpenVPN today). `free` is in because the app is free: no payments, no ads.
-- Privacy policy: https://rohinmaharjan.com.np/quietroute/privacy.html, landing page: https://rohinmaharjan.com.np/quietroute/
+- Privacy policy: https://techpasa.com/apps/quietroute/privacy/, landing page: https://techpasa.com/apps/quietroute/
 - Promotional text: `Private browsing in one tap. Pick from servers worldwide and see each one's latency before you connect.`
 
 **Google Play**

@@ -119,8 +119,8 @@ space, active keyboards), add it to the manifest of every target that links that
 | Subtitle | `metadata/en-US/subtitle.txt` |
 | Category | Primary Utilities, secondary Productivity (`metadata/*_category.txt`) |
 | Description / keywords / promotional text | `metadata/en-US/` |
-| Privacy policy URL | https://rohinmaharjan.com.np/quietroute/privacy.html |
-| Support and marketing URL | https://rohinmaharjan.com.np/quietroute/ |
+| Privacy policy URL | https://techpasa.com/apps/quietroute/privacy/ |
+| Support and marketing URL | https://techpasa.com/apps/quietroute/ |
 | Copyright | `2026 Quietroute Technologies Private Limited` (the registered name) |
 | Price | Free |
 
