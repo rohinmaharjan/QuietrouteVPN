@@ -184,7 +184,7 @@ public enum QuickAction {
 
 /// What the widget shows, shared through the app group.
 public enum SharedStatus {
-    public static let appGroup = "group.com.quietroute.vpn"
+    public static let appGroup = "group.com.techpasa.quietroute"
     private static let activeKey = "Quietroute.StatusActive", textKey = "Quietroute.StatusText"
 
     public static func write(active: Bool, text: String) {

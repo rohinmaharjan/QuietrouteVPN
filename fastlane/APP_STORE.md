@@ -7,9 +7,9 @@ side is in [PLAY_CONSOLE.md](PLAY_CONSOLE.md); the listing text is in `metadata/
 
 Facts the answers rest on (from the project):
 
-- Three targets: the app `com.quietroute.vpn`, the Packet Tunnel extension
-  `com.quietroute.vpn.tunnel` and the widget `com.quietroute.vpn.widget`, sharing the app group
-  `group.com.quietroute.vpn`.
+- Three targets: the app `com.techpasa.quietroute`, the Packet Tunnel extension
+  `com.techpasa.quietroute.tunnel` and the widget `com.techpasa.quietroute.widget`, sharing the app group
+  `group.com.techpasa.quietroute`.
 - The app and the tunnel have the Network Extensions entitlement `packet-tunnel-provider`; the
   tunnel runs OpenVPN through TunnelKit (GPL v3 with an App Store permission, see `../NOTICE.md`).
 - iPhone and iPad (`TARGETED_DEVICE_FAMILY = 1,2`), iOS 18 and later, version 2.0 (build 2).
@@ -19,7 +19,7 @@ Facts the answers rest on (from the project):
 
 ## Status (December 2026)
 
-**Done in the project:** bundle IDs and app group under `com.quietroute.vpn`, privacy manifests
+**Done in the project:** bundle IDs and app group under `com.techpasa.quietroute`, privacy manifests
 (section 3), `ITSAppUsesNonExemptEncryption` (section 9), the app icon, the iPad Connect layout
 (portrait and landscape), and the 6.9-inch iPhone and 13-inch iPad screenshots (section 5). A
 Release build for a device succeeds (unsigned).
@@ -108,7 +108,7 @@ space, active keyboards), add it to the manifest of every target that links that
 | Platforms | iOS |
 | Name | `Quietroute: Fast VPN & Proxy` (`metadata/en-US/name.txt`, 30 max) |
 | Primary language | English (U.S.) |
-| Bundle ID | `com.quietroute.vpn` |
+| Bundle ID | `com.techpasa.quietroute` |
 | SKU | `quietroute-ios` (any unique text) |
 | User access | Full access |
 

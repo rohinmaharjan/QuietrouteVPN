@@ -46,7 +46,7 @@
             android:theme="@android:style/Theme.NoDisplay" />
         <!-- The OpenVPN engine's notification and its Reconnect button open these names. -->
         <activity-alias
-            android:name="com.quietroute.vpn.activities.MainActivity"
+            android:name="com.techpasa.quietroute.activities.MainActivity"
             android:exported="false"
             android:targetActivity=".vpn.OpenAppActivity" />
         <activity-alias
