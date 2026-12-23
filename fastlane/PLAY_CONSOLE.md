@@ -1,6 +1,6 @@
 # Play Console answers for Quietroute VPN
 
-What to enter in each Play Console form for `com.quietroute.vpn`, version 2.0 (versionCode 2).
+What to enter in each Play Console form for `com.techpasa.quietroute`, version 2.0 (versionCode 2).
 Checked against Google's help pages in December 2026 (links at the end). Keep the answers in step
 with the app: if it starts sending anything to a server of ours, or adds ads, analytics or an
 account, the Data safety, Ads and VPN answers change.
@@ -26,8 +26,14 @@ health, government and VPN apps). The first submission, from the personal TKOX a
 rejected for this on 5 December 2026 ("Violation of Play Console Requirements", area: Developer
 Account). An appeal won't help.
 
-Plan: **convert TKOX from a personal to an organization account**, so the app, its package
-name, signing key, reviews and history stay where they are and nothing has to be transferred.
+**New package name (23 December 2026):** the app is now `com.techpasa.quietroute`, to match the
+company. Play fixes the package name of an app entry for good, so the rejected entry
+(`com.quietroute.vpn`, never published) can't be reused: once the account is an organization,
+create a new app there (section 1) and fill in the forms again from this file.
+The old entry was deleted on 23 December 2026 (recoverable until 30 December).
+
+Plan: **convert TKOX from a personal to an organization account**, so the account's other apps
+stay where they are and nothing has to be transferred.
 The change is one-way: an organization account can't go back to personal. Only the account
 owner can make it.
 
@@ -46,9 +52,10 @@ owner can make it.
    verified, and link it to the developer account.
 5. **Change account type** in Play Console (owner only), once the website is verified: enter the
    organization details (type Company/business, the D-U-N-S number, contact phone and email,
-   both verified) and wait for organization verification. Check afterwards that Quietroute is
-   still listed on the account.
-6. **Re-submit.** Check the declarations, update trader status to the company's details, and send
+   both verified) and wait for organization verification. Check afterwards that the
+   other apps are still listed on the account.
+6. **Submit as a new app.** Wait at least 72 hours after the change (Google's advice), create the
+   app with the new package name, fill in the declarations, update trader status to the company's details, and send
    the release for review. Organization accounts don't need the 12-tester, 14-day closed test, so
    production can be applied for straight away; turn managed publishing on before sending the
    production release (see "Managed publishing" below).
@@ -83,13 +90,13 @@ Copy from `fastlane/metadata/android/en-US/`: `title.txt`, `short_description.tx
 | Tags | Virtual private network (VPN), Privacy & security, Network connectivity, Wi-fi |
 | AI asset declaration | Don't label assets |
 | Email | coderohin@gmail.com (already public in the privacy policy) |
-| Website | https://rohinmaharjan.com.np/quietroute/ |
-| Privacy policy | https://rohinmaharjan.com.np/quietroute/privacy.html |
+| Website | https://techpasa.com/apps/quietroute/ |
+| Privacy policy | https://techpasa.com/apps/quietroute/privacy/ |
 
 ## 3. App content
 
 ### Privacy policy
-`https://rohinmaharjan.com.np/quietroute/privacy.html` (also linked in the app: Settings → Privacy policy, and on the VPN notice).
+`https://techpasa.com/apps/quietroute/privacy/` (also linked in the app: Settings → Privacy policy, and on the VPN notice).
 
 ### App access
 **All functionality in my app is available without any access restrictions.** (No sign-in.)
@@ -237,7 +244,7 @@ Only after ics-openvpn's author has granted a licence for it (see NOTICE.md), an
   RESEARCH.md and the privacy policy, and add an ads section to the policy (AdMob, the advertising ID,
   consent in the EEA/UK, a link to Google's policy). The in-app VPN notice already changes by build.
 - **AdMob account:** create the app in AdMob, put its IDs in `ads.properties`, set up the consent
-  message (Privacy & messaging → GDPR), and add an `app-ads.txt` on rohinmaharjan.com.np.
+  message (Privacy & messaging → GDPR), and add an `app-ads.txt` on techpasa.com (the developer website) and rohinmaharjan.com.np.
 
 ## Sources
 - [VpnService policy and declaration](https://support.google.com/googleplay/android-developer/answer/12564964)
