@@ -31,7 +31,10 @@ Play fixes the package name of an app entry for good, so the old entry (Quietrou
 `com.quietroute.vpn`, rejected and never published) can't be reused. It was deleted on
 23 December 2026 (recoverable until 30 December). The new entry was created as a draft
 the same day (app id 4973727460812817398) with the English listing text, icon, banner and phone
-screenshots; store settings, the App content forms, tablet screenshots and the bundle are still to do.
+screenshots. The store settings, all 11 App content forms and the bundle (a draft internal testing
+release, not rolled out) were saved on 24 December 2026; nothing has been sent for review. Still to do:
+tablet screenshots, and the VPN service, foreground service and location forms, which Play had not
+shown yet.
 Google's automatic installer check is off (it adds Google code to a GPL app). Don't send it for review while the account is personal: it would be rejected
 for the same reason.
 
@@ -125,28 +128,33 @@ Copy from `fastlane/metadata/android/en-US/`: `title.txt`, `short_description.tx
 
 ### Data safety
 
-My recommendation is **no data collected and no data shared**, because:
-
-- Google's definition: "Collect" means sending data off the device. Data the app only uses on the
-  phone doesn't need to be declared. The app reads the Wi-Fi name (with location access) and the
-  installed-app list (for split tunneling) only on the phone, and stores settings only on the
-  phone. None of it is sent anywhere.
-- The developer has no server and receives nothing.
-- The user's own traffic goes, encrypted, to the VPN Gate server the user picks, and DNS lookups go
-  to the DNS provider the user picks. That is the service the user asked for: the app is a pipe, and
-  it doesn't read, keep or send that traffic anywhere else.
+Saved on 24 December 2026: **web browsing history is collected and shared.** The developer has no
+server and receives nothing, but Google's definition of "collect" is sending data off the device, to
+the developer *or a third party*. In Full VPN, the volunteer who runs the VPN Gate server can see which
+sites the user's apps connect to and may keep logs, so the form says so.
 
 | Question | Answer |
 |---|---|
-| Does your app collect or share any of the required user data types? | **No** |
-| (Then the form ends; the store shows "No data collected" and "No data shared".) | |
+| Does your app collect or share any of the required user data types? | **Yes** |
+| Is all of the user data collected by your app encrypted in transit? | **No** (see below) |
+| Account creation | My app does not allow users to create an account |
+| Can users log in with accounts created outside the app? | **No** |
+| Do you provide a way to request that data is deleted? | **No** (the developer holds none) |
+| Data types | Only **Web browsing → Web browsing history** |
+| Collected, shared or both | **Both** |
+| Processed ephemerally? | **No** (server operators may keep logs) |
+| Required or optional | **Required** (users can't turn it off) |
+| Why it is collected, and why it is shared | **App functionality** only |
 
-**The one judgement call.** Google's pages don't say outright whether the traffic a VPN carries for
-the user counts as "collection". If review pushes back, the
-alternative is to declare: **Collected and shared: Web browsing → Web browsing history**, purpose
-"App functionality", required, encrypted in transit (Yes), deletion request (No: nothing is kept
-by the developer), with the note that it goes to VPN Gate servers the user chooses. Answer the VPN
-declaration's data question (below) the same way as here.
+**Why encrypted in transit is No.** Full VPN and the built-in DNS choices are encrypted, but a DNS
+server the user types in is asked over plain DNS in DNS-only mode (`OpenVpnEngine.kt`,
+`encrypted = dns.id != "custom"`). Change the answer to Yes only after that is fixed.
+
+Not declared, because it never leaves the phone: the Wi-Fi name (read with location access), the
+installed-app list (split tunneling) and the settings.
+
+The privacy policy (English and Nepali) says the same. Answer the VPN declaration's data question
+(below) the same way as here.
 
 ### Government apps / Financial features / Health / News
 - Government app: **No**
@@ -163,13 +171,13 @@ declaration's data question (below) the same way as here.
 |---|---|
 | Is providing a VPN the core functionality of your application? | **Yes** |
 | Video: app opened and the VPN being used (≤ 90 s, YouTube unlisted link) | Video A below |
-| What data does your VPN service collect or share? | **None** (same answer as Data safety) |
+| What data does your VPN service collect or share? | **Web browsing history**, collected and shared for app functionality (same answer as Data safety): the VPN Gate server the user connects to can see which sites their apps connect to. The developer receives nothing |
 | Video: the prominent disclosure, consent and non-consent (≤ 90 s) | Video B below |
 | Does your application redirect or manipulate user traffic from other apps on a device for monetization purposes? | **No** |
 
 Encryption (the policy requires traffic to be encrypted from the phone to the VPN endpoint): Full VPN
 uses OpenVPN: a TLS handshake, then the data is encrypted with AES-GCM or ChaCha20 where the server supports it (many VPN Gate servers still use AES-128-CBC, which is also encryption). DNS only sends just DNS lookups, inside a VpnService, to the
-chosen resolver.
+chosen resolver; they are encrypted for the built-in DNS choices, but not for a DNS server the user types in.
 
 ### Foreground service types: `FOREGROUND_SERVICE_SPECIAL_USE`
 
