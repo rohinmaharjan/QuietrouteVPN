@@ -7,16 +7,16 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		AA00000000000000000003B0 /* QuietrouteUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000003F0 /* QuietrouteUITests.swift */; };
+		AA00000000000000000003B0 /* VpnPasaUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000003F0 /* VpnPasaUITests.swift */; };
 		AA00000000000000000000B3 /* TunnelVpnEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000000F6 /* TunnelVpnEngine.swift */; };
 		AA00000000000000000000B4 /* TunnelKitOpenVPN in Frameworks */ = {isa = PBXBuildFile; productRef = AA00000000000000000000D1 /* TunnelKitOpenVPN */; };
-		AA00000000000000000000B5 /* QuietrouteTunnel.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = AA00000000000000000000F7 /* QuietrouteTunnel.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		AA00000000000000000000B5 /* VpnPasaTunnel.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = AA00000000000000000000F7 /* VpnPasaTunnel.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		AA00000000000000000000B6 /* PacketTunnelProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000000F8 /* PacketTunnelProvider.swift */; };
 		AA00000000000000000000B7 /* DnsTunnel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000000F9 /* DnsTunnel.swift */; };
 		AA00000000000000000000B8 /* TunnelKitOpenVPNAppExtension in Frameworks */ = {isa = PBXBuildFile; productRef = AA00000000000000000000D2 /* TunnelKitOpenVPNAppExtension */; };
 		AA00000000000000000000B9 /* NetworkExtension.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AA00000000000000000000FC /* NetworkExtension.framework */; };
 		AA0000000000000000000BB0 /* NetworkExtension.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AA00000000000000000000FC /* NetworkExtension.framework */; };
-		AA00000000000000000000B1 /* QuietrouteApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000000F1 /* QuietrouteApp.swift */; };
+		AA00000000000000000000B1 /* VpnPasaApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000000F1 /* VpnPasaApp.swift */; };
 		AA00000000000000000001B0 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000001F0 /* RootView.swift */; };
 		AA00000000000000000001B1 /* Common.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000001F1 /* Common.swift */; };
 		AA00000000000000000001B2 /* ConnectView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000001F2 /* ConnectView.swift */; };
@@ -24,14 +24,14 @@
 		AA00000000000000000001B4 /* SpeedView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000001F4 /* SpeedView.swift */; };
 		AA00000000000000000001B5 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000001F5 /* SettingsView.swift */; };
 		AA00000000000000000001B6 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000001F6 /* OnboardingView.swift */; };
-		AA00000000000000000001BK /* QuietrouteKit in Frameworks */ = {isa = PBXBuildFile; productRef = AA00000000000000000000D3 /* QuietrouteKit */; };
+		AA00000000000000000001BK /* VpnPasaKit in Frameworks */ = {isa = PBXBuildFile; productRef = AA00000000000000000000D3 /* VpnPasaKit */; };
 		AA00000000000000000002B0 /* FeatureViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000002F0 /* FeatureViews.swift */; };
 		AA00000000000000000002B1 /* ToggleVpnIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000002F1 /* ToggleVpnIntent.swift */; };
 		AA00000000000000000002B2 /* ToggleVpnIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000002F1 /* ToggleVpnIntent.swift */; };
-		AA00000000000000000002B3 /* QuietrouteWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000002F2 /* QuietrouteWidget.swift */; };
-		AA00000000000000000002B4 /* QuietrouteKit in Frameworks */ = {isa = PBXBuildFile; productRef = AA00000000000000000000D4 /* QuietrouteKit */; };
-		AA00000000000000000002B5 /* QuietrouteKit in Frameworks */ = {isa = PBXBuildFile; productRef = AA00000000000000000000D5 /* QuietrouteKit */; };
-		AA00000000000000000002B6 /* QuietrouteWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = AA00000000000000000002F5 /* QuietrouteWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		AA00000000000000000002B3 /* VpnPasaWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000002F2 /* VpnPasaWidget.swift */; };
+		AA00000000000000000002B4 /* VpnPasaKit in Frameworks */ = {isa = PBXBuildFile; productRef = AA00000000000000000000D4 /* VpnPasaKit */; };
+		AA00000000000000000002B5 /* VpnPasaKit in Frameworks */ = {isa = PBXBuildFile; productRef = AA00000000000000000000D5 /* VpnPasaKit */; };
+		AA00000000000000000002B6 /* VpnPasaWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = AA00000000000000000002F5 /* VpnPasaWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		AA00000000000000000004B0 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000004F0 /* PrivacyInfo.xcprivacy */; };
 		AA00000000000000000004B1 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000004F1 /* PrivacyInfo.xcprivacy */; };
 		AA00000000000000000004B2 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000004F2 /* PrivacyInfo.xcprivacy */; };
@@ -39,16 +39,16 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		AA00000000000000000003F0 /* QuietrouteUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuietrouteUITests.swift; sourceTree = "<group>"; };
-		AA00000000000000000003F1 /* QuietrouteUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = QuietrouteUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA00000000000000000003F0 /* VpnPasaUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VpnPasaUITests.swift; sourceTree = "<group>"; };
+		AA00000000000000000003F1 /* VpnPasaUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = VpnPasaUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		AA00000000000000000000F6 /* TunnelVpnEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TunnelVpnEngine.swift; sourceTree = "<group>"; };
-		AA00000000000000000000F7 /* QuietrouteTunnel.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = QuietrouteTunnel.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA00000000000000000000F7 /* VpnPasaTunnel.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = VpnPasaTunnel.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		AA00000000000000000000F8 /* PacketTunnelProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PacketTunnelProvider.swift; sourceTree = "<group>"; };
 		AA00000000000000000000F9 /* DnsTunnel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DnsTunnel.swift; sourceTree = "<group>"; };
 		AA00000000000000000000FA /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		AA00000000000000000000FB /* QuietrouteTunnel.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = QuietrouteTunnel.entitlements; sourceTree = "<group>"; };
+		AA00000000000000000000FB /* VpnPasaTunnel.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = VpnPasaTunnel.entitlements; sourceTree = "<group>"; };
 		AA00000000000000000000FC /* NetworkExtension.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = NetworkExtension.framework; path = System/Library/Frameworks/NetworkExtension.framework; sourceTree = SDKROOT; };
-		AA00000000000000000000F1 /* QuietrouteApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuietrouteApp.swift; sourceTree = "<group>"; };
+		AA00000000000000000000F1 /* VpnPasaApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VpnPasaApp.swift; sourceTree = "<group>"; };
 		AA00000000000000000000F3 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		AA00000000000000000000F4 /* iosApp.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = iosApp.entitlements; sourceTree = "<group>"; };
 		AA00000000000000000000F5 /* iosApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = iosApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -61,10 +61,10 @@
 		AA00000000000000000001F6 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
 		AA00000000000000000002F0 /* FeatureViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeatureViews.swift; sourceTree = "<group>"; };
 		AA00000000000000000002F1 /* ToggleVpnIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToggleVpnIntent.swift; sourceTree = "<group>"; };
-		AA00000000000000000002F2 /* QuietrouteWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuietrouteWidget.swift; sourceTree = "<group>"; };
+		AA00000000000000000002F2 /* VpnPasaWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VpnPasaWidget.swift; sourceTree = "<group>"; };
 		AA00000000000000000002F3 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		AA00000000000000000002F4 /* QuietrouteWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = QuietrouteWidget.entitlements; sourceTree = "<group>"; };
-		AA00000000000000000002F5 /* QuietrouteWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = QuietrouteWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA00000000000000000002F4 /* VpnPasaWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = VpnPasaWidget.entitlements; sourceTree = "<group>"; };
+		AA00000000000000000002F5 /* VpnPasaWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = VpnPasaWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		AA00000000000000000004F0 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		AA00000000000000000004F1 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		AA00000000000000000004F2 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
@@ -84,7 +84,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				AA00000000000000000000B4 /* TunnelKitOpenVPN in Frameworks */,
-				AA00000000000000000001BK /* QuietrouteKit in Frameworks */,
+				AA00000000000000000001BK /* VpnPasaKit in Frameworks */,
 				AA0000000000000000000BB0 /* NetworkExtension.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -95,7 +95,7 @@
 			files = (
 				AA00000000000000000000B8 /* TunnelKitOpenVPNAppExtension in Frameworks */,
 				AA00000000000000000000B9 /* NetworkExtension.framework in Frameworks */,
-				AA00000000000000000002B4 /* QuietrouteKit in Frameworks */,
+				AA00000000000000000002B4 /* VpnPasaKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -103,7 +103,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				AA00000000000000000002B5 /* QuietrouteKit in Frameworks */,
+				AA00000000000000000002B5 /* VpnPasaKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -116,8 +116,8 @@
 			dstPath = "";
 			dstSubfolderSpec = 13;
 			files = (
-				AA00000000000000000000B5 /* QuietrouteTunnel.appex in Embed Foundation Extensions */,
-				AA00000000000000000002B6 /* QuietrouteWidget.appex in Embed Foundation Extensions */,
+				AA00000000000000000000B5 /* VpnPasaTunnel.appex in Embed Foundation Extensions */,
+				AA00000000000000000002B6 /* VpnPasaWidget.appex in Embed Foundation Extensions */,
 			);
 			name = "Embed Foundation Extensions";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -137,14 +137,14 @@
 			containerPortal = AA00000000000000000000R1 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = AA00000000000000000000T2;
-			remoteInfo = QuietrouteTunnel;
+			remoteInfo = VpnPasaTunnel;
 		};
 		AA00000000000000000002X1 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = AA00000000000000000000R1 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = AA00000000000000000000T3;
-			remoteInfo = QuietrouteWidget;
+			remoteInfo = VpnPasaWidget;
 		};
 /* End PBXContainerItemProxy section */
 
@@ -156,32 +156,32 @@
 		};
 		AA00000000000000000000X2 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = AA00000000000000000000T2 /* QuietrouteTunnel */;
+			target = AA00000000000000000000T2 /* VpnPasaTunnel */;
 			targetProxy = AA00000000000000000000X1 /* PBXContainerItemProxy */;
 		};
 		AA00000000000000000002X2 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = AA00000000000000000000T3 /* QuietrouteWidget */;
+			target = AA00000000000000000000T3 /* VpnPasaWidget */;
 			targetProxy = AA00000000000000000002X1 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
 /* Begin PBXGroup section */
-		AA00000000000000000003G0 /* QuietrouteUITests */ = {
+		AA00000000000000000003G0 /* VpnPasaUITests */ = {
 			isa = PBXGroup;
 			children = (
-				AA00000000000000000003F0 /* QuietrouteUITests.swift */,
+				AA00000000000000000003F0 /* VpnPasaUITests.swift */,
 			);
-			path = QuietrouteUITests;
+			path = VpnPasaUITests;
 			sourceTree = "<group>";
 		};
 		AA00000000000000000000G1 = {
 			isa = PBXGroup;
 			children = (
 				AA00000000000000000000G2 /* iosApp */,
-				AA00000000000000000000G4 /* QuietrouteTunnel */,
-				AA00000000000000000000G6 /* QuietrouteWidget */,
-				AA00000000000000000003G0 /* QuietrouteUITests */,
+				AA00000000000000000000G4 /* VpnPasaTunnel */,
+				AA00000000000000000000G6 /* VpnPasaWidget */,
+				AA00000000000000000003G0 /* VpnPasaUITests */,
 				AA00000000000000000000G5 /* Frameworks */,
 				AA00000000000000000000G3 /* Products */,
 			);
@@ -190,7 +190,7 @@
 		AA00000000000000000000G2 /* iosApp */ = {
 			isa = PBXGroup;
 			children = (
-				AA00000000000000000000F1 /* QuietrouteApp.swift */,
+				AA00000000000000000000F1 /* VpnPasaApp.swift */,
 				AA00000000000000000001F0 /* RootView.swift */,
 				AA00000000000000000001F1 /* Common.swift */,
 				AA00000000000000000001F2 /* ConnectView.swift */,
@@ -213,34 +213,34 @@
 			isa = PBXGroup;
 			children = (
 				AA00000000000000000000F5 /* iosApp.app */,
-				AA00000000000000000000F7 /* QuietrouteTunnel.appex */,
-				AA00000000000000000002F5 /* QuietrouteWidget.appex */,
-				AA00000000000000000003F1 /* QuietrouteUITests.xctest */,
+				AA00000000000000000000F7 /* VpnPasaTunnel.appex */,
+				AA00000000000000000002F5 /* VpnPasaWidget.appex */,
+				AA00000000000000000003F1 /* VpnPasaUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
 		};
-		AA00000000000000000000G4 /* QuietrouteTunnel */ = {
+		AA00000000000000000000G4 /* VpnPasaTunnel */ = {
 			isa = PBXGroup;
 			children = (
 				AA00000000000000000000F8 /* PacketTunnelProvider.swift */,
 				AA00000000000000000000F9 /* DnsTunnel.swift */,
 				AA00000000000000000000FA /* Info.plist */,
-				AA00000000000000000000FB /* QuietrouteTunnel.entitlements */,
+				AA00000000000000000000FB /* VpnPasaTunnel.entitlements */,
 				AA00000000000000000004F1 /* PrivacyInfo.xcprivacy */,
 			);
-			path = QuietrouteTunnel;
+			path = VpnPasaTunnel;
 			sourceTree = "<group>";
 		};
-		AA00000000000000000000G6 /* QuietrouteWidget */ = {
+		AA00000000000000000000G6 /* VpnPasaWidget */ = {
 			isa = PBXGroup;
 			children = (
-				AA00000000000000000002F2 /* QuietrouteWidget.swift */,
+				AA00000000000000000002F2 /* VpnPasaWidget.swift */,
 				AA00000000000000000002F3 /* Info.plist */,
-				AA00000000000000000002F4 /* QuietrouteWidget.entitlements */,
+				AA00000000000000000002F4 /* VpnPasaWidget.entitlements */,
 				AA00000000000000000004F2 /* PrivacyInfo.xcprivacy */,
 			);
-			path = QuietrouteWidget;
+			path = VpnPasaWidget;
 			sourceTree = "<group>";
 		};
 		AA00000000000000000000G5 /* Frameworks */ = {
@@ -254,9 +254,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		AA00000000000000000003T0 /* QuietrouteUITests */ = {
+		AA00000000000000000003T0 /* VpnPasaUITests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = AA00000000000000000003L0 /* Build configuration list for PBXNativeTarget "QuietrouteUITests" */;
+			buildConfigurationList = AA00000000000000000003L0 /* Build configuration list for PBXNativeTarget "VpnPasaUITests" */;
 			buildPhases = (
 				AA00000000000000000003P0 /* Sources */,
 				AA00000000000000000003P1 /* Frameworks */,
@@ -266,9 +266,9 @@
 			dependencies = (
 				AA00000000000000000003X2 /* PBXTargetDependency */,
 			);
-			name = QuietrouteUITests;
-			productName = QuietrouteUITests;
-			productReference = AA00000000000000000003F1 /* QuietrouteUITests.xctest */;
+			name = VpnPasaUITests;
+			productName = VpnPasaUITests;
+			productReference = AA00000000000000000003F1 /* VpnPasaUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 		AA00000000000000000000T1 /* iosApp */ = {
@@ -289,15 +289,15 @@
 			name = iosApp;
 			packageProductDependencies = (
 				AA00000000000000000000D1 /* TunnelKitOpenVPN */,
-				AA00000000000000000000D3 /* QuietrouteKit */,
+				AA00000000000000000000D3 /* VpnPasaKit */,
 			);
 			productName = iosApp;
 			productReference = AA00000000000000000000F5 /* iosApp.app */;
 			productType = "com.apple.product-type.application";
 		};
-		AA00000000000000000000T2 /* QuietrouteTunnel */ = {
+		AA00000000000000000000T2 /* VpnPasaTunnel */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = AA00000000000000000000L3 /* Build configuration list for PBXNativeTarget "QuietrouteTunnel" */;
+			buildConfigurationList = AA00000000000000000000L3 /* Build configuration list for PBXNativeTarget "VpnPasaTunnel" */;
 			buildPhases = (
 				AA00000000000000000000E2 /* Sources */,
 				AA00000000000000000000E3 /* Frameworks */,
@@ -307,18 +307,18 @@
 			);
 			dependencies = (
 			);
-			name = QuietrouteTunnel;
+			name = VpnPasaTunnel;
 			packageProductDependencies = (
 				AA00000000000000000000D2 /* TunnelKitOpenVPNAppExtension */,
-				AA00000000000000000000D4 /* QuietrouteKit */,
+				AA00000000000000000000D4 /* VpnPasaKit */,
 			);
-			productName = QuietrouteTunnel;
-			productReference = AA00000000000000000000F7 /* QuietrouteTunnel.appex */;
+			productName = VpnPasaTunnel;
+			productReference = AA00000000000000000000F7 /* VpnPasaTunnel.appex */;
 			productType = "com.apple.product-type.app-extension";
 		};
-		AA00000000000000000000T3 /* QuietrouteWidget */ = {
+		AA00000000000000000000T3 /* VpnPasaWidget */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = AA00000000000000000000L4 /* Build configuration list for PBXNativeTarget "QuietrouteWidget" */;
+			buildConfigurationList = AA00000000000000000000L4 /* Build configuration list for PBXNativeTarget "VpnPasaWidget" */;
 			buildPhases = (
 				AA00000000000000000002P1 /* Sources */,
 				AA00000000000000000002P2 /* Frameworks */,
@@ -328,12 +328,12 @@
 			);
 			dependencies = (
 			);
-			name = QuietrouteWidget;
+			name = VpnPasaWidget;
 			packageProductDependencies = (
-				AA00000000000000000000D5 /* QuietrouteKit */,
+				AA00000000000000000000D5 /* VpnPasaKit */,
 			);
-			productName = QuietrouteWidget;
-			productReference = AA00000000000000000002F5 /* QuietrouteWidget.appex */;
+			productName = VpnPasaWidget;
+			productReference = AA00000000000000000002F5 /* VpnPasaWidget.appex */;
 			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
@@ -362,16 +362,16 @@
 			mainGroup = AA00000000000000000000G1;
 			packageReferences = (
 				AA00000000000000000000K1 /* XCLocalSwiftPackageReference "../third_party/tunnelkit" */,
-				AA00000000000000000000K2 /* XCLocalSwiftPackageReference "QuietrouteKit" */,
+				AA00000000000000000000K2 /* XCLocalSwiftPackageReference "VpnPasaKit" */,
 			);
 			productRefGroup = AA00000000000000000000G3 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				AA00000000000000000000T1 /* iosApp */,
-				AA00000000000000000000T2 /* QuietrouteTunnel */,
-				AA00000000000000000000T3 /* QuietrouteWidget */,
-				AA00000000000000000003T0 /* QuietrouteUITests */,
+				AA00000000000000000000T2 /* VpnPasaTunnel */,
+				AA00000000000000000000T3 /* VpnPasaWidget */,
+				AA00000000000000000003T0 /* VpnPasaUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -410,7 +410,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				AA00000000000000000003B0 /* QuietrouteUITests.swift in Sources */,
+				AA00000000000000000003B0 /* VpnPasaUITests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -418,7 +418,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				AA00000000000000000000B1 /* QuietrouteApp.swift in Sources */,
+				AA00000000000000000000B1 /* VpnPasaApp.swift in Sources */,
 				AA00000000000000000001B0 /* RootView.swift in Sources */,
 				AA00000000000000000001B1 /* Common.swift in Sources */,
 				AA00000000000000000001B2 /* ConnectView.swift in Sources */,
@@ -445,7 +445,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				AA00000000000000000002B3 /* QuietrouteWidget.swift in Sources */,
+				AA00000000000000000002B3 /* VpnPasaWidget.swift in Sources */,
 				AA00000000000000000002B2 /* ToggleVpnIntent.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -458,7 +458,7 @@
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				GENERATE_INFOPLIST_FILE = YES;
-				PRODUCT_BUNDLE_IDENTIFIER = com.techpasa.quietroute.uitests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.techpasa.vpnpasa.uitests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -471,7 +471,7 @@
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				GENERATE_INFOPLIST_FILE = YES;
-				PRODUCT_BUNDLE_IDENTIFIER = com.techpasa.quietroute.uitests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.techpasa.vpnpasa.uitests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -536,7 +536,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.techpasa.quietroute;
+				PRODUCT_BUNDLE_IDENTIFIER = com.techpasa.vpnpasa;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -555,7 +555,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.techpasa.quietroute;
+				PRODUCT_BUNDLE_IDENTIFIER = com.techpasa.vpnpasa;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -565,15 +565,15 @@
 		AA00000000000000000000C5 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				CODE_SIGN_ENTITLEMENTS = QuietrouteTunnel/QuietrouteTunnel.entitlements;
+				CODE_SIGN_ENTITLEMENTS = VpnPasaTunnel/VpnPasaTunnel.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				INFOPLIST_FILE = QuietrouteTunnel/Info.plist;
+				INFOPLIST_FILE = VpnPasaTunnel/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.techpasa.quietroute.tunnel;
+				PRODUCT_BUNDLE_IDENTIFIER = com.techpasa.vpnpasa.tunnel;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
 				SWIFT_VERSION = 5.0;
@@ -584,15 +584,15 @@
 		AA00000000000000000000C6 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				CODE_SIGN_ENTITLEMENTS = QuietrouteTunnel/QuietrouteTunnel.entitlements;
+				CODE_SIGN_ENTITLEMENTS = VpnPasaTunnel/VpnPasaTunnel.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				INFOPLIST_FILE = QuietrouteTunnel/Info.plist;
+				INFOPLIST_FILE = VpnPasaTunnel/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.techpasa.quietroute.tunnel;
+				PRODUCT_BUNDLE_IDENTIFIER = com.techpasa.vpnpasa.tunnel;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
 				SWIFT_VERSION = 5.0;
@@ -603,15 +603,15 @@
 		AA00000000000000000000C7 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				CODE_SIGN_ENTITLEMENTS = QuietrouteWidget/QuietrouteWidget.entitlements;
+				CODE_SIGN_ENTITLEMENTS = VpnPasaWidget/VpnPasaWidget.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				INFOPLIST_FILE = QuietrouteWidget/Info.plist;
+				INFOPLIST_FILE = VpnPasaWidget/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.techpasa.quietroute.widget;
+				PRODUCT_BUNDLE_IDENTIFIER = com.techpasa.vpnpasa.widget;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
 				SWIFT_VERSION = 5.0;
@@ -622,15 +622,15 @@
 		AA00000000000000000000C8 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				CODE_SIGN_ENTITLEMENTS = QuietrouteWidget/QuietrouteWidget.entitlements;
+				CODE_SIGN_ENTITLEMENTS = VpnPasaWidget/VpnPasaWidget.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				INFOPLIST_FILE = QuietrouteWidget/Info.plist;
+				INFOPLIST_FILE = VpnPasaWidget/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.techpasa.quietroute.widget;
+				PRODUCT_BUNDLE_IDENTIFIER = com.techpasa.vpnpasa.widget;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
 				SWIFT_VERSION = 5.0;
@@ -641,7 +641,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		AA00000000000000000003L0 /* Build configuration list for PBXNativeTarget "QuietrouteUITests" */ = {
+		AA00000000000000000003L0 /* Build configuration list for PBXNativeTarget "VpnPasaUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				AA00000000000000000003C0 /* Debug */,
@@ -668,7 +668,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		AA00000000000000000000L3 /* Build configuration list for PBXNativeTarget "QuietrouteTunnel" */ = {
+		AA00000000000000000000L3 /* Build configuration list for PBXNativeTarget "VpnPasaTunnel" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				AA00000000000000000000C5 /* Debug */,
@@ -677,7 +677,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		AA00000000000000000000L4 /* Build configuration list for PBXNativeTarget "QuietrouteWidget" */ = {
+		AA00000000000000000000L4 /* Build configuration list for PBXNativeTarget "VpnPasaWidget" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				AA00000000000000000000C7 /* Debug */,
@@ -693,9 +693,9 @@
 			isa = XCLocalSwiftPackageReference;
 			relativePath = ../third_party/tunnelkit;
 		};
-		AA00000000000000000000K2 /* XCLocalSwiftPackageReference "QuietrouteKit" */ = {
+		AA00000000000000000000K2 /* XCLocalSwiftPackageReference "VpnPasaKit" */ = {
 			isa = XCLocalSwiftPackageReference;
-			relativePath = QuietrouteKit;
+			relativePath = VpnPasaKit;
 		};
 /* End XCLocalSwiftPackageReference section */
 
@@ -708,17 +708,17 @@
 			isa = XCSwiftPackageProductDependency;
 			productName = TunnelKitOpenVPNAppExtension;
 		};
-		AA00000000000000000000D3 /* QuietrouteKit */ = {
+		AA00000000000000000000D3 /* VpnPasaKit */ = {
 			isa = XCSwiftPackageProductDependency;
-			productName = QuietrouteKit;
+			productName = VpnPasaKit;
 		};
-		AA00000000000000000000D4 /* QuietrouteKit */ = {
+		AA00000000000000000000D4 /* VpnPasaKit */ = {
 			isa = XCSwiftPackageProductDependency;
-			productName = QuietrouteKit;
+			productName = VpnPasaKit;
 		};
-		AA00000000000000000000D5 /* QuietrouteKit */ = {
+		AA00000000000000000000D5 /* VpnPasaKit */ = {
 			isa = XCSwiftPackageProductDependency;
-			productName = QuietrouteKit;
+			productName = VpnPasaKit;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};

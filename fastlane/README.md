@@ -28,5 +28,5 @@ were chosen is in `../RESEARCH.md`, section 6. Before release, check that every
 claim is still true (servers, "no ads", kill switch) and never add "no-logs",
 "unlimited" or "free" until they are.
 
-The privacy policy and landing page live on the personal website
-(`personal-website/data/privacy/quietroute.toml` and `data/apps/quietroute.toml`).
+The privacy policy and landing page live on techpasa.com (`techpasa-website`:
+`src/content/privacy/vpn-pasa.md` and `src/data/apps.ts`).

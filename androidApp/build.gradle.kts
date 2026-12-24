@@ -7,11 +7,11 @@ plugins {
 }
 
 android {
-    namespace = "com.techpasa.quietroute"
+    namespace = "com.techpasa.vpnpasa"
     compileSdk = libs.versions.android.compileSdk.get().toInt()
 
     defaultConfig {
-        applicationId = "com.techpasa.quietroute"
+        applicationId = "com.techpasa.vpnpasa"
         minSdk = libs.versions.android.minSdk.get().toInt()
         targetSdk = libs.versions.android.targetSdk.get().toInt()
         versionCode = 2

@@ -1,4 +1,4 @@
-# Quietroute VPN: research and store listing
+# VPN Pasa: research and store listing
 
 Researched November 2026. Sources are listed at the end.
 
@@ -54,32 +54,34 @@ Things to know before shipping it:
 
 ## 5. Name
 
-**Quietroute VPN.** The app was first called Openlane, but OPENLANE, Inc. (a large car-auction company) holds OPENLANE marks in the US, Canada, the UK, the EU and elsewhere, has apps in both stores, and enforces its name (WIPO case D2026-2396). It was renamed before the first store upload.
+**VPN Pasa** (since 24 December 2026; `com.techpasa.vpnpasa`), to match Techpasa's other apps (Duepasa, Explore Pasa) and to put "VPN", the word people search for, first in the name. A search of Google Play and the App Store that day found no app called VPN Pasa; trademarks were not searched.
 
-Name check, December 2026 (USPTO, WIPO Global Brand Database, Google Play, App Store, web):
-- **Quietroute:** no marks, no apps, nothing in VPN. Chosen.
+Before that it was Quietroute VPN. The app was first called Openlane, but OPENLANE, Inc. (a large car-auction company) holds OPENLANE marks in the US, Canada, the UK, the EU and elsewhere, has apps in both stores, and enforces its name (WIPO case D2026-2396). It was renamed to Quietroute before the first store upload.
+
+Name check for that rename, December 2026 (USPTO, WIPO Global Brand Database, Google Play, App Store, web):
+- **Quietroute:** no marks, no apps, nothing in VPN. Used until 24 December 2026.
 - Hushway and Lumaroute: also clear; backups.
 - Calmway: live US mark 6731752 (lotions and supplements); calmway.com belongs to that brand.
 - Passwell: live Australian mark 2073226; sounds like a password manager.
 - Veilway: "Veilway: Ad Block Browser" is already on Google Play, beside VPNs named Veil.
 - Earlier rejects: Skylane (SkyVPN, SkyLink VPN), Driftline (DriftVPN), Harborline and Tidewall (existing VPN brands).
 
-This is a screen, not legal clearance. quietroute.com is someone else's, so the pages live on the company site, techpasa.com/apps/quietroute/.
+This is a screen, not legal clearance. The pages live on the company site, techpasa.com/apps/vpn-pasa/.
 
 ## 6. Store listing
 
 **App Store**
-- Name (30 characters): `Quietroute: Fast VPN & Proxy` (28). Same as the Play title: "fast vpn" and "vpn proxy" are phrases people search, and the brand alone is searched by no one yet.
+- Name (30 characters): `VPN Pasa: Fast VPN & Proxy` (26). Same as the Play title: "fast vpn" and "vpn proxy" are phrases people search, and the brand alone is searched by no one yet.
 - Subtitle (30): `Secure Wi-Fi, one-tap connect`
 - Keywords (100, no spaces after commas, and no words already in the name or subtitle, which Apple indexes too):
   `free,dns,changer,speed,test,hide,ip,security,hotspot,kill,switch,travel,streaming,usa,uk,japan` (94 characters)
   - Apple combines words across the name, subtitle and keyword field, so `speed`+`test` also matches "vpn speed test", `dns`+`changer` matches "dns changer", and `japan` matches "vpn japan".
   - Left out: `vpn`, `fast`, `proxy` (already in the name), `wifi`, `secure` (in the subtitle), `private` (searched less than the rest, and the list is full), `shield` (Hotspot Shield is a competitor's brand) and `wireguard` (the app uses OpenVPN today). `free` is in because the app is free: no payments, no ads.
-- Privacy policy: https://techpasa.com/apps/quietroute/privacy/, landing page: https://techpasa.com/apps/quietroute/
+- Privacy policy: https://techpasa.com/apps/vpn-pasa/privacy/, landing page: https://techpasa.com/apps/vpn-pasa/
 - Promotional text: `Private browsing in one tap. Pick from servers worldwide and see each one's latency before you connect.`
 
 **Google Play**
-- Title (30): `Quietroute: Fast VPN & Proxy` (28). Play's metadata rules ban "free", "best", "#1" and "top" in titles, and repeating keywords, so "free" goes in the description only.
+- Title (30): `VPN Pasa: Fast VPN & Proxy` (26). Play's metadata rules ban "free", "best", "#1" and "top" in titles, and repeating keywords, so "free" goes in the description only.
 - Short description (80): `Fast, private VPN with kill switch, DNS changer and speed test for public Wi-Fi.`
 - Google Play has no keyword field: it reads the title, short description and long description, so the long description should naturally repeat "VPN", "proxy", "DNS changer", "speed test", "hide IP" and "kill switch".
 

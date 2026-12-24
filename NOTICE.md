@@ -2,7 +2,7 @@
 
 Copyright (C) 2026 Rohin Maharjan
 
-Quietroute VPN is free software: you can redistribute it and/or modify it under the terms of the
+VPN Pasa is free software: you can redistribute it and/or modify it under the terms of the
 GNU General Public License as published by the Free Software Foundation, either version 2 of
 the License, or (at your option) any later version.
 
@@ -15,7 +15,7 @@ The source code is at https://github.com/rohinmaharjan/QuietrouteVPN.
 
 ## Which version applies to each app
 
-Quietroute's own code (everything outside `third_party/`) is "GPL version 2 or later", so it can
+VPN Pasa's own code (everything outside `third_party/`) is "GPL version 2 or later", so it can
 be combined with both engines:
 
 - **Android** builds in OpenVPN 2 through ics-openvpn. OpenVPN 2 is GPL version 2 only, so the
@@ -25,7 +25,7 @@ be combined with both engines:
 
 ## Additional permission for the Apple App Store
 
-For Quietroute's own code, the same additional permission TunnelKit grants (wording from
+For VPN Pasa's own code, the same additional permission TunnelKit grants (wording from
 libsignal-protocol-c):
 
 > Additional Permissions For Submission to Apple App Store: Provided that you are otherwise in
@@ -63,5 +63,5 @@ build, which contains neither library.
 `openvpn/build.gradle.kts` changes ics-openvpn at build time (two calls added to a copy of
 `OpenVPNService.java`, see `patchEngine`); the change is part of this source.
 
-"OpenVPN" is a trademark of OpenVPN Inc. Quietroute VPN is not affiliated with OpenVPN Inc,
+"OpenVPN" is a trademark of OpenVPN Inc. VPN Pasa is not affiliated with OpenVPN Inc,
 the ics-openvpn project or VPN Gate.

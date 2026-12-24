@@ -1,4 +1,4 @@
-import QuietrouteKit
+import VpnPasaKit
 import SwiftUI
 
 enum Phase { case off, busy, on, failed }
@@ -74,7 +74,7 @@ struct ConnectView: View {
                 }
             }
             .background(Color(.systemGroupedBackground))
-            .navigationTitle("Quietroute")
+            .navigationTitle("VPN Pasa")
             .navigationBarTitleDisplayMode(.inline)
             .sensoryFeedback(.impact(weight: .medium), trigger: taps)
             .sensoryFeedback(trigger: phase) { _, new in

@@ -18,11 +18,11 @@
     </queries>
 
     <application
-        android:name=".QuietrouteApp"
+        android:name=".VpnPasaApp"
         android:allowBackup="false"
         android:icon="@mipmap/ic_launcher"
         android:roundIcon="@mipmap/ic_launcher_round"
-        android:label="Quietroute"
+        android:label="VPN Pasa"
         android:supportsRtl="true"
         android:theme="@android:style/Theme.Material.NoActionBar"
         tools:replace="android:allowBackup">
@@ -46,7 +46,7 @@
             android:theme="@android:style/Theme.NoDisplay" />
         <!-- The OpenVPN engine's notification and its Reconnect button open these names. -->
         <activity-alias
-            android:name="com.techpasa.quietroute.activities.MainActivity"
+            android:name="com.techpasa.vpnpasa.activities.MainActivity"
             android:exported="false"
             android:targetActivity=".vpn.OpenAppActivity" />
         <activity-alias
@@ -75,25 +75,25 @@
             android:taskAffinity=""
             android:theme="@android:style/Theme.NoDisplay" />
         <service
-            android:name=".vpn.QuietrouteTile"
+            android:name=".vpn.VpnPasaTile"
             android:exported="true"
             android:icon="@drawable/ic_power"
-            android:label="Quietroute"
+            android:label="VPN Pasa"
             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
             <intent-filter>
                 <action android:name="android.service.quicksettings.action.QS_TILE" />
             </intent-filter>
         </service>
         <receiver
-            android:name=".vpn.QuietrouteWidget"
+            android:name=".vpn.VpnPasaWidget"
             android:exported="false"
-            android:label="Quietroute">
+            android:label="VPN Pasa">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
             </intent-filter>
             <meta-data
                 android:name="android.appwidget.provider"
-                android:resource="@xml/widget_quietroute" />
+                android:resource="@xml/widget_vpnpasa" />
         </receiver>
         <!-- DNS only: a VPN that carries just DNS lookups. -->
         <service

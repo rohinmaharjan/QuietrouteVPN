@@ -21,8 +21,8 @@ device() { # name, type → udid (created once, reused)
 }
 
 ONLY="${1:-}" # iPhone69 or iPad13 to take just one set
-for entry in "iPhone69|Quietroute 6.9|com.apple.CoreSimulator.SimDeviceType.iPhone-18-Pro-Max" \
-             "iPad13|Quietroute iPad 13|com.apple.CoreSimulator.SimDeviceType.iPad-Pro-13-inch-M5-12GB"; do
+for entry in "iPhone69|VPN Pasa 6.9|com.apple.CoreSimulator.SimDeviceType.iPhone-18-Pro-Max" \
+             "iPad13|VPN Pasa iPad 13|com.apple.CoreSimulator.SimDeviceType.iPad-Pro-13-inch-M5-12GB"; do
   IFS='|' read -r prefix name type <<<"$entry"
   [ -z "$ONLY" ] || [ "$ONLY" = "$prefix" ] || continue
   udid=$(device "$name" "$type")
@@ -43,10 +43,10 @@ for entry in "iPhone69|Quietroute 6.9|com.apple.CoreSimulator.SimDeviceType.iPho
   # A stuck run is stopped after 10 minutes.
   # Its output goes nowhere, so the pipe below ends as soon as xcodebuild does.
   ( sleep 600; pkill -f "derivedDataPath iosApp/build/shots" ) >/dev/null 2>&1 & guard=$!
-  TEST_RUNNER_QUIETROUTE_SHOTS="$TMP/$prefix" xcodebuild test \
+  TEST_RUNNER_VPNPASA_SHOTS="$TMP/$prefix" xcodebuild test \
     -project iosApp/iosApp.xcodeproj -scheme iosApp \
     -destination "id=$udid" -derivedDataPath iosApp/build/shots \
-    -only-testing:QuietrouteUITests/QuietrouteUITests/testStoreScreenshots \
+    -only-testing:VpnPasaUITests/VpnPasaUITests/testStoreScreenshots \
     ARCHS=arm64 ONLY_ACTIVE_ARCH=YES CODE_SIGNING_ALLOWED=NO 2>&1 \
     | grep -E --line-buffered '\[shots\]|error:|failed|passed|TEST (SUCCEEDED|FAILED)' || true
   pkill -P "$guard" 2>/dev/null; kill "$guard" 2>/dev/null || true

@@ -1,6 +1,6 @@
 # Registering the company in Nepal
 
-Both stores take VPN apps only from organizations, so Quietroute needs a registered company
+Both stores take VPN apps only from organizations, so VPN Pasa needs a registered company
 (see [PLAY_CONSOLE.md](PLAY_CONSOLE.md) section 0 and [APP_STORE.md](APP_STORE.md) section 1).
 This is how to register a **private limited company** with the Office of the Company Registrar
 (OCR), online in CAMIS. One person can be the only shareholder and director.

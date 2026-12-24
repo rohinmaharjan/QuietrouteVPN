@@ -1,4 +1,4 @@
-import QuietrouteKit
+import VpnPasaKit
 import SwiftUI
 
 struct SpeedView: View {

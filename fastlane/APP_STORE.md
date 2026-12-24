@@ -1,4 +1,4 @@
-# App Store steps for Quietroute VPN (iOS)
+# App Store steps for VPN Pasa (iOS)
 
 What has to happen before the iOS app can go on the App Store, and what to enter in App Store
 Connect. Written in December 2026; check Apple's current pages before each step. The Google Play
@@ -7,9 +7,9 @@ side is in [PLAY_CONSOLE.md](PLAY_CONSOLE.md); the listing text is in `metadata/
 
 Facts the answers rest on (from the project):
 
-- Three targets: the app `com.techpasa.quietroute`, the Packet Tunnel extension
-  `com.techpasa.quietroute.tunnel` and the widget `com.techpasa.quietroute.widget`, sharing the app group
-  `group.com.techpasa.quietroute`.
+- Three targets: the app `com.techpasa.vpnpasa`, the Packet Tunnel extension
+  `com.techpasa.vpnpasa.tunnel` and the widget `com.techpasa.vpnpasa.widget`, sharing the app group
+  `group.com.techpasa.vpnpasa`.
 - The app and the tunnel have the Network Extensions entitlement `packet-tunnel-provider`; the
   tunnel runs OpenVPN through TunnelKit (GPL v3 with an App Store permission, see `../NOTICE.md`).
 - iPhone and iPad (`TARGETED_DEVICE_FAMILY = 1,2`), iOS 18 and later, version 2.0 (build 2).
@@ -19,7 +19,7 @@ Facts the answers rest on (from the project):
 
 ## Status (December 2026)
 
-**Done in the project:** bundle IDs and app group under `com.techpasa.quietroute`, privacy manifests
+**Done in the project:** bundle IDs and app group under `com.techpasa.vpnpasa`, privacy manifests
 (section 3), `ITSAppUsesNonExemptEncryption` (section 9), the app icon, the iPad Connect layout
 (portrait and landscape), and the 6.9-inch iPhone and 13-inch iPad screenshots (section 5). A
 Release build for a device succeeds (unsigned).
@@ -35,7 +35,7 @@ Release build for a device succeeds (unsigned).
   address changes, update `metadata/en-US/*_url.txt` and section 5.
 - [ ] 5. Apple Developer Program as an organization, US$99 a year; Apple phones to verify
   (section 1).
-- [ ] 6. In Xcode, pick the company team for iosApp, QuietrouteTunnel and QuietrouteWidget
+- [ ] 6. In Xcode, pick the company team for iosApp, VpnPasaTunnel and VpnPasaWidget
   (section 2).
 - [ ] 7. Test on a real iPhone: `iosApp/run-ui-tests.sh` (real connection, IP change, kill switch,
   auto-connect, reboot). Not run since the rename; needs the team from step 6.
@@ -58,7 +58,7 @@ rejected, as Google Play rejected the personal TKOX account.
 
 If you don't have an Apple Developer membership yet, enroll the company directly; that is quicker
 than asking Apple to convert an individual membership (possible, founder or co-founder only, but
-reported to take a month or more). Enroll the Quietroute company (see [PLAY_CONSOLE.md](PLAY_CONSOLE.md) section 0 for registering
+reported to take a month or more). Enroll the company (see [PLAY_CONSOLE.md](PLAY_CONSOLE.md) section 0 for registering
 it and getting its D-U-N-S number; the same number serves both stores):
 
 1. An Apple Account with two-factor authentication, ideally a company address you'll keep.
@@ -72,7 +72,7 @@ it and getting its D-U-N-S number; the same number serves both stores):
 The project names no signing team on purpose: the old one belonged to another organization.
 
 1. Xcode → Settings → Accounts: add the company Apple Account.
-2. For each target (iosApp, QuietrouteTunnel, QuietrouteWidget) → Signing & Capabilities: pick the
+2. For each target (iosApp, VpnPasaTunnel, VpnPasaWidget) → Signing & Capabilities: pick the
    company team, keep "Automatically manage signing". Xcode registers the three bundle IDs, the
    app group and the Network Extensions capability in that team.
 3. Never pick another team, or the IDs get registered there and are hard to get back.
@@ -85,8 +85,8 @@ Each target has its own `PrivacyInfo.xcprivacy`, bundled as a resource:
 | File | Declares |
 |---|---|
 | `iosApp/iosApp/PrivacyInfo.xcprivacy` | `UserDefaults`: `CA92.1`, `1C8F.1`; file timestamp: `C617.1` |
-| `iosApp/QuietrouteTunnel/PrivacyInfo.xcprivacy` | `UserDefaults`: `CA92.1`, `1C8F.1`; file timestamp: `C617.1` |
-| `iosApp/QuietrouteWidget/PrivacyInfo.xcprivacy` | `UserDefaults`: `CA92.1`, `1C8F.1` |
+| `iosApp/VpnPasaTunnel/PrivacyInfo.xcprivacy` | `UserDefaults`: `CA92.1`, `1C8F.1`; file timestamp: `C617.1` |
+| `iosApp/VpnPasaWidget/PrivacyInfo.xcprivacy` | `UserDefaults`: `CA92.1`, `1C8F.1` |
 
 All three: `NSPrivacyTracking` false, no tracking domains, no collected data types.
 
@@ -106,10 +106,10 @@ space, active keyboards), add it to the manifest of every target that links that
 | Field | Answer |
 |---|---|
 | Platforms | iOS |
-| Name | `Quietroute: Fast VPN & Proxy` (`metadata/en-US/name.txt`, 30 max) |
+| Name | `VPN Pasa: Fast VPN & Proxy` (`metadata/en-US/name.txt`, 30 max) |
 | Primary language | English (U.S.) |
-| Bundle ID | `com.techpasa.quietroute` |
-| SKU | `quietroute-ios` (any unique text) |
+| Bundle ID | `com.techpasa.vpnpasa` |
+| SKU | `vpnpasa-ios` (any unique text) |
 | User access | Full access |
 
 ## 5. App information and listing
@@ -119,13 +119,13 @@ space, active keyboards), add it to the manifest of every target that links that
 | Subtitle | `metadata/en-US/subtitle.txt` |
 | Category | Primary Utilities, secondary Productivity (`metadata/*_category.txt`) |
 | Description / keywords / promotional text | `metadata/en-US/` |
-| Privacy policy URL | https://techpasa.com/apps/quietroute/privacy/ |
-| Support and marketing URL | https://techpasa.com/apps/quietroute/ |
-| Copyright | `2026 Quietroute Technologies Private Limited` (the registered name) |
+| Privacy policy URL | https://techpasa.com/apps/vpn-pasa/privacy/ |
+| Support and marketing URL | https://techpasa.com/apps/vpn-pasa/ |
+| Copyright | `2026 <registered company name>` (exactly as on the certificate) |
 | Price | Free |
 
 Guideline 5.4 also wants the listing and privacy policy to say clearly what user data is collected
-and how it's used, and the app must never sell or share it. Quietroute collects none: say so in
+and how it's used, and the app must never sell or share it. VPN Pasa collects none: say so in
 both. Don't market it as a way around government blocks or regional restrictions.
 
 **Screenshots.** In `screenshots/en-US/`: six from a 6.9-inch iPhone (1320 × 2868, `iPhone69-*`)
@@ -172,8 +172,8 @@ it to `iosApp/Info.plist` as `ITSEncryptionExportComplianceCode` so later builds
 1. Raise the build number (`CFBundleVersion` in each target's `Info.plist`) for every upload.
 2. Xcode → Product → Archive (device, Release) → Distribute App → App Store Connect.
 3. Optional: TestFlight first, on your own devices.
-4. Review notes: "Quietroute is a free VPN client with no account or sign-in. It connects to
-   public VPN Gate servers (an academic project of the University of Tsukuba), which Quietroute
+4. Review notes: "VPN Pasa is a free VPN client with no account or sign-in. It connects to
+   public VPN Gate servers (an academic project of the University of Tsukuba), which VPN Pasa
    does not run. Tap the power button on the Connect screen to connect; iOS asks once to add the
    VPN configuration. DNS-only mode sends only DNS lookups through the tunnel. No data is
    collected."
@@ -181,7 +181,7 @@ it to `iosApp/Info.plist` as `ITSEncryptionExportComplianceCode` so later builds
    Store equivalent of Play's managed publishing).
 6. Submit for review.
 
-If App Review answers under 5.4 that the app must use `NEVPNManager`: Quietroute uses
+If App Review answers under 5.4 that the app must use `NEVPNManager`: VPN Pasa uses
 `NETunnelProviderManager` with a Packet Tunnel extension, which is a subclass of `NEVPNManager`
 and the API Apple documents for custom VPN protocols; reply saying so in Resolution Center.
 

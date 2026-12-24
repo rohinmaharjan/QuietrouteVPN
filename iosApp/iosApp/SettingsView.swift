@@ -1,4 +1,4 @@
-import QuietrouteKit
+import VpnPasaKit
 import SwiftUI
 
 struct SettingsView: View {
@@ -128,7 +128,7 @@ struct SettingsView: View {
                     Button { model.replayOnboarding() } label: {
                         Label("Show welcome screens", systemImage: "play.circle")
                     }
-                    Link(destination: URL(string: "https://techpasa.com/apps/quietroute/privacy/")!) {
+                    Link(destination: URL(string: "https://techpasa.com/apps/vpn-pasa/privacy/")!) {
                         Label("Privacy policy", systemImage: "hand.raised")
                     }
                     Link(destination: URL(string: "https://github.com/rohinmaharjan/QuietrouteVPN")!) {

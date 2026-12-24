@@ -1,4 +1,4 @@
-import QuietrouteKit
+import VpnPasaKit
 import StoreKit
 import SwiftUI
 import WidgetKit

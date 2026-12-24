@@ -1,6 +1,6 @@
-# Play Console answers for Quietroute VPN
+# Play Console answers for VPN Pasa
 
-What to enter in each Play Console form for `com.techpasa.quietroute`, version 2.0 (versionCode 2).
+What to enter in each Play Console form for `com.techpasa.vpnpasa`, version 2.0 (versionCode 2).
 Checked against Google's help pages in December 2026 (links at the end). Keep the answers in step
 with the app: if it starts sending anything to a server of ours, or adds ads, analytics or an
 account, the Data safety, Ads and VPN answers change.
@@ -26,11 +26,14 @@ health, government and VPN apps). The first submission, from the personal TKOX a
 rejected for this on 5 December 2026 ("Violation of Play Console Requirements", area: Developer
 Account). An appeal won't help.
 
-**New package name (23 December 2026):** the app is now `com.techpasa.quietroute`, to match the
-company. Play fixes the package name of an app entry for good, so the rejected entry
-(`com.quietroute.vpn`, never published) can't be reused: once the account is an organization,
-create a new app there (section 1) and fill in the forms again from this file.
-The old entry was deleted on 23 December 2026 (recoverable until 30 December).
+**New name and package (24 December 2026):** the app is now VPN Pasa, `com.techpasa.vpnpasa`.
+Play fixes the package name of an app entry for good, so the old entry (Quietroute,
+`com.quietroute.vpn`, rejected and never published) can't be reused. It was deleted on
+23 December 2026 (recoverable until 30 December). The new entry was created as a draft
+the same day (app id 4973727460812817398) with the English listing text, icon, banner and phone
+screenshots; store settings, the App content forms, tablet screenshots and the bundle are still to do.
+Google's automatic installer check is off (it adds Google code to a GPL app). Don't send it for review while the account is personal: it would be rejected
+for the same reason.
 
 Plan: **convert TKOX from a personal to an organization account**, so the account's other apps
 stay where they are and nothing has to be transferred.
@@ -72,7 +75,7 @@ Sources: [Convert a personal developer account to an organization account](https
 
 | Field | Answer |
 |---|---|
-| App name | `Quietroute: Fast VPN & Proxy` |
+| App name | `VPN Pasa: Fast VPN & Proxy` |
 | Default language | English (United States) – en-US |
 | App or game | App |
 | Free or paid | Free (this can't be changed to paid later) |
@@ -90,13 +93,13 @@ Copy from `fastlane/metadata/android/en-US/`: `title.txt`, `short_description.tx
 | Tags | Virtual private network (VPN), Privacy & security, Network connectivity, Wi-fi |
 | AI asset declaration | Don't label assets |
 | Email | coderohin@gmail.com (already public in the privacy policy) |
-| Website | https://techpasa.com/apps/quietroute/ |
-| Privacy policy | https://techpasa.com/apps/quietroute/privacy/ |
+| Website | https://techpasa.com/apps/vpn-pasa/ |
+| Privacy policy | https://techpasa.com/apps/vpn-pasa/privacy/ |
 
 ## 3. App content
 
 ### Privacy policy
-`https://techpasa.com/apps/quietroute/privacy/` (also linked in the app: Settings → Privacy policy, and on the VPN notice).
+`https://techpasa.com/apps/vpn-pasa/privacy/` (also linked in the app: Settings → Privacy policy, and on the VPN notice).
 
 ### App access
 **All functionality in my app is available without any access restrictions.** (No sign-in.)
@@ -173,7 +176,7 @@ chosen resolver.
 | Field | Answer |
 |---|---|
 | Use case | Choose **VPN** if it is in the list; otherwise "Other" and write `VPN` |
-| Description | `Quietroute is a VPN app. Its three VpnServices run as foreground services while the user is connected: the OpenVPN tunnel (Full VPN), a DNS-only VPN that sends just DNS lookups to the DNS provider the user picks, and the kill switch, which holds traffic back while the VPN reconnects so it doesn't leak outside the VPN. Each one starts only when the user connects (or turns on Always-on VPN in Android settings) and stops when they disconnect. The notification shows the connection and has a Disconnect button.` |
+| Description | `VPN Pasa is a VPN app. Its three VpnServices run as foreground services while the user is connected: the OpenVPN tunnel (Full VPN), a DNS-only VPN that sends just DNS lookups to the DNS provider the user picks, and the kill switch, which holds traffic back while the VPN reconnects so it doesn't leak outside the VPN. Each one starts only when the user connects (or turns on Always-on VPN in Android settings) and stops when they disconnect. The notification shows the connection and has a Disconnect button.` |
 | Impact if deferred or interrupted | `The VPN connection would drop. The user's apps would then send their traffic unencrypted outside the VPN, revealing their IP address on public Wi-Fi, and with the kill switch on they would lose internet access until the VPN service is running again. The user started the connection and expects it to stay up until they disconnect.` |
 | Video | Video A (it shows connecting, the notification, and disconnecting) |
 
@@ -190,9 +193,9 @@ no `ACCESS_BACKGROUND_LOCATION`). Submitted on 2026-12-05:
 ## 4. Videos to record (on the phone, screen recording, then upload to YouTube as Unlisted)
 
 **Video A, the VPN in use (about 60 s):**
-1. Open Quietroute from the home screen.
+1. Open VPN Pasa from the home screen.
 2. Tap the power button in Full VPN; tap OK on Android's "Connection request"; it shows Protected.
-3. Pull down the notification shade: show the Quietroute notification and the key icon.
+3. Pull down the notification shade: show the VPN Pasa notification and the key icon.
 4. Open a browser and load a page (for example an IP-check page showing the VPN server's country).
 5. Back in the app, switch to DNS only and connect; show "Secure DNS on".
 6. Disconnect with the power button; the notification goes away.
@@ -238,7 +241,7 @@ Only after ics-openvpn's author has granted a licence for it (see NOTICE.md), an
   Advertising or marketing, Analytics and Fraud prevention, encrypted in transit; not optional.
   Check that guide against the SDK version you ship.
 - **VPN declaration:** keep "No" to redirecting or manipulating other apps' traffic for money; ads
-  are only shown in Quietroute's own screens.
+  are only shown in VPN Pasa's own screens.
 - **Target audience:** stays 18 and over (AdMob's families rules don't apply).
 - **Store text and privacy policy:** remove "no ads" from `full_description.txt`, `description.txt`,
   RESEARCH.md and the privacy policy, and add an ads section to the policy (AdMob, the advertising ID,

@@ -1,4 +1,4 @@
-rootProject.name = "QuietrouteVPN"
+rootProject.name = "VpnPasaVPN"
 
 pluginManagement {
     repositories {

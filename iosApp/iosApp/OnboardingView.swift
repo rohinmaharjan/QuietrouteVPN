@@ -1,4 +1,4 @@
-import QuietrouteKit
+import VpnPasaKit
 import SwiftUI
 import UIKit
 
@@ -14,9 +14,9 @@ private struct Page {
 
 @MainActor private let pages = [
     Page(icon: "lock.shield.fill", title: "Private by default",
-         body: "Quietroute encrypts the traffic between your \(device) and the VPN server, so public Wi-Fi stays private."),
+         body: "VPN Pasa encrypts the traffic between your \(device) and the VPN server, so public Wi-Fi stays private."),
     Page(icon: "globe.americas.fill", title: "Servers around the world",
-         body: "Pick a country, or let Quietroute find the fastest server using live latency."),
+         body: "Pick a country, or let VPN Pasa find the fastest server using live latency."),
     Page(icon: "bolt.fill", title: "One tap and you're on",
          body: "When you connect, \(system) asks once to add a VPN configuration. You can turn it off any time."),
 ]
